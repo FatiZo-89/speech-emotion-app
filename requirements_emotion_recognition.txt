@@ -1,7 +1,8 @@
-tensorflow>=2.15
-librosa>=0.10
-gradio>=4.0
+tensorflow-cpu>=2.16
+librosa
+streamlit>=1.39
 joblib
 numpy
+pandas
 matplotlib
 scikit-learn
