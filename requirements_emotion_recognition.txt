@@ -1,8 +1,0 @@
-tensorflow-cpu>=2.16
-librosa
-streamlit>=1.39
-joblib
-numpy
-pandas
-matplotlib
-scikit-learn
